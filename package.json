@@ -1,0 +1,32 @@
+{
+	"name": "rss-reply",
+	"version": "0.1.0",
+	"description": "Gives each WordPress user a personal feed URL, so they can reply to posts from a feed reader.",
+	"author": "Brian Hendrickson",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"readme": "node bin/readme-to-md.mjs",
+		"preplugin-zip": "npm run readme"
+	},
+	"dependencies": {
+		"@wordpress/block-editor": "latest",
+		"@wordpress/blocks": "latest",
+		"@wordpress/i18n": "latest"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^37.3.0"
+	},
+	"files": [
+		"rss-reply.php",
+		"uninstall.php",
+		"readme.txt",
+		"LICENSE",
+		"includes",
+		"assets"
+	]
+}
